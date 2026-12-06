@@ -21,6 +21,8 @@
 
 ## Introduction
 
+**Note:** The live demo is no longer available. This project was originally deployed on Heroku and has since been taken offline. The full source code remains available in this repository, and the app can be run locally with a Google Sheets service account (`creds.json`), as described in the Deployment section.
+
 The [Moodtracker](https://satisfaction-survey-sd-a479e4d4f1cf.herokuapp.com/) project was inspired by a tool already in use at [Workhuman](https://www.workhuman.com/about-us/), a global software company that builds technology that enhances the employee experience and drives company cultures forward. *Moodtracker* is a survey tool designed to gauge employee satisfaction and provide valuable insights through survey data analysis.
 
 ## User Story
